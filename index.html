@@ -153,7 +153,48 @@ body{background:#0b0b0b;color:#f3f3ef}.top{background:#080808;border-bottom:1px 
 .faq-list{max-width:900px;margin:0 auto;display:grid;gap:12px}.faq-list details{background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:17px 19px;box-shadow:var(--shadow)}.faq-list summary{cursor:pointer;font-weight:800;color:var(--green-dark);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";font-size:22px;color:var(--gold-soft);flex:0 0 auto}.faq-list details[open] summary:after{content:"−"}.faq-list details p{margin:12px 0 0;color:var(--text-secondary);line-height:1.75}.faq-list a{color:var(--green-dark);font-weight:800}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TaxiService","@id":"https://ootycabz.com/#taxi-service","name":"Ooty Cabz Taxi Service","url":"https://ootycabz.com/","image":"https://ootycabz.com/doddabetta-peak.jpg","telephone":"+919650847369","email":"info@ootycabz.com","contactPoint":{"@type":"ContactPoint","telephone":"+916379827467","contactType":"customer service","areaServed":"IN"},"areaServed":["Ooty","Coonoor","Kotagiri","Pykara","Mudumalai","Masinagudi","Coimbatore","Mettupalayam","Mysore","Kodaikanal"],"address":{"@type":"PostalAddress","streetAddress":"Ooty Main Bus Stand, Kathadimattam","addressLocality":"Ooty","addressRegion":"Tamil Nadu","postalCode":"643001","addressCountry":"IN"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://ootycabz.com/#localbusiness",
+      "name": "Ooty Cabz Taxi Service",
+      "url": "https://ootycabz.com/",
+      "image": "https://ootycabz.com/doddabetta-peak.jpg",
+      "telephone": "+919650847369",
+      "email": "info@ootycabz.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ooty Main Bus Stand, Mani Vihar, Kathadimattam",
+        "addressLocality": "Ooty",
+        "addressRegion": "The Nilgiris, Tamil Nadu",
+        "postalCode": "643001",
+        "addressCountry": "IN"
+      },
+      "areaServed": ["Ooty", "Coonoor", "Kotagiri", "Pykara", "Mudumalai", "Masinagudi", "Coimbatore", "Mettupalayam", "Mysore", "Kodaikanal"],
+      "sameAs": ["https://www.instagram.com/ootycabztaxi/", "https://maps.app.goo.gl/CPDzhmiV6NYrobVJ7"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+919650847369",
+        "contactType": "booking enquiries",
+        "availableLanguage": ["English", "Tamil", "Hindi"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ootycabz.com/#faqs",
+      "mainEntity": [
+        {"@type":"Question","name":"How can I book an Ooty Cabz taxi?","acceptedAnswer":{"@type":"Answer","text":"Contact Ooty Cabz by phone or WhatsApp at +91 96508 47369. Share your pickup, destination or tour, travel date, pickup time, passenger count and preferred vehicle."}},
+        {"@type":"Question","name":"Do you provide Coimbatore Airport and Mettupalayam railway station pickups?","acceptedAnswer":{"@type":"Answer","text":"Ooty Cabz accepts pre-booking enquiries for private transfers between Ooty, Coimbatore Airport and Mettupalayam Railway Station. Share your flight or train arrival time when requesting a quote."}},
+        {"@type":"Question","name":"Which sightseeing trips can I book?","acceptedAnswer":{"@type":"Answer","text":"You can enquire about Ooty local sightseeing, Coonoor and Kotagiri, Pykara, Mudumalai and Avalanche trips. Avalanche access and some stops depend on local permissions, road conditions and weather."}},
+        {"@type":"Question","name":"How is my taxi fare confirmed?","acceptedAnswer":{"@type":"Answer","text":"Ooty Cabz provides a trip-specific quote based on your route, travel date, passenger count and preferred vehicle. Fare and vehicle availability are confirmed directly before the booking is final."}},
+        {"@type":"Question","name":"Will submitting the booking form confirm my taxi?","acceptedAnswer":{"@type":"Answer","text":"The form prepares your trip enquiry for WhatsApp. Your booking is final only after Ooty Cabz confirms driver and route availability with you."}},
+        {"@type":"Question","name":"Will the car air conditioning be on during the Mettupalayam–Ooty ghat drive?","acceptedAnswer":{"@type":"Answer","text":"For safety on the steep Mettupalayam–Ooty ghat road, the air conditioning may be switched off during that section of the journey."}}
+      ]
+    }
+  ]
+}
 </script>
 
 <!-- Premium visual enhancement: keeps the existing content and SEO structure intact. -->
