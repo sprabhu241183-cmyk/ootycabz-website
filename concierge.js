@@ -7,4 +7,18 @@ toggle.addEventListener('click',()=>setOpen(!panel.classList.contains('open')));
 root.querySelector('.oc-close').addEventListener('click',()=>setOpen(false));
 const date=root.querySelector('#oc-date');const now=new Date();date.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
 root.querySelector('#oc-trip-form').addEventListener('submit',function(e){e.preventDefault();const v=id=>root.querySelector('#oc-'+id).value.trim();const fields={pickup:v('pickup'),drop:v('drop'),date:v('date'),time:v('time'),passengers:v('passengers'),vehicle:v('vehicle')};if(Object.values(fields).some(x=>!x)){alert('Please complete all six trip details.');return;}if(fields.date<date.min){alert('Please choose today or a future date.');return;}const msg='Hello Ooty Cabz, I would like to plan a Nilgiris trip.\n\nPickup: '+fields.pickup+'\nDrop / Circuit: '+fields.drop+'\nDate: '+fields.date+'\nTime: '+fields.time+'\nPassengers: '+fields.passengers+'\nPreferred vehicle: '+fields.vehicle+'\n\nPlease check vehicle availability and share your exact fare. I understand this is not yet a confirmed booking.';window.open('https://wa.me/919650847369?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');});
+
+/* Keep floating helpers from covering footer/contact details on small screens. */
+const footer=document.querySelector('.footer');
+if(footer && 'IntersectionObserver' in window){
+ const floating=root;
+ const install=document.getElementById('pwaInstall');
+ const io=new IntersectionObserver(entries=>{
+   const visible=entries.some(entry=>entry.isIntersecting);
+   floating.style.visibility=visible?'hidden':'visible';
+   floating.style.pointerEvents=visible?'none':'auto';
+   if(install){install.style.visibility=visible?'hidden':'';install.style.pointerEvents=visible?'none':'';}
+ },{root:null,threshold:0.08});
+ io.observe(footer);
+}
 })();
