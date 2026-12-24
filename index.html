@@ -467,6 +467,46 @@ body{background:var(--brand-cream)!important;color:var(--brand-ink)!important;fo
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
+
+<style id="ootycabz-accessibility-mobile-fix">
+/* Final accessibility pass: readable text on every light section and card. */
+:root{--text-primary:#1c2b25;--text-secondary:#4b5d53}
+body{color:#1c2b25!important;background:#f7f5ef!important}
+.section,.section.soft,.soft{color:#1c2b25!important}
+.head .sub,.sub{color:#4b5d53!important;opacity:1!important}
+.card p,.fleet p,.place p,.review p,.gallerybody p,.trustcard p,
+.gallerynote,.field label,.estimate-note,.quickitem small,
+.card li,.fleet li,.place li,.review small,.review p,
+#reviews .review p,#reviews .review small{
+ color:#405249!important;opacity:1!important;font-weight:400!important
+}
+.card h3,.fleet h3,.place h3,.review h3,.gallerybody h3,
+.quick-title,.title{color:#123c30!important;opacity:1!important}
+.review,.review *{opacity:1!important}
+.review p{font-size:15px!important;line-height:1.75!important}
+.stars{color:#d18a19!important}
+.faq-list details{background:#fff!important;color:#24352d!important;border:1px solid #dfe7df!important;border-radius:14px!important;box-shadow:0 8px 22px rgba(18,60,48,.07)!important}
+.faq-list summary{color:#173d32!important;font-weight:700!important}
+.faq-list details p,.faq-list details a{color:#405249!important;opacity:1!important}
+.route{color:#173d32!important}
+.footer{color:#e8ede7!important}
+.footer p,.footer a{opacity:1!important}
+#oc-concierge-toggle{color:#10251c!important}
+#oc-concierge-panel{color:#f8f5e9!important}
+#oc-concierge-panel p{color:#e0e8e2!important}
+#oc-concierge-panel label{color:#f0dda8!important}
+#oc-concierge-panel .oc-note{color:#d0d9d2!important}
+#pwaInstall{z-index:80!important}
+@media(max-width:600px){
+ body{padding-bottom:calc(86px + env(safe-area-inset-bottom))!important}
+ .review p{font-size:15px!important}
+ .bottomnav{z-index:100!important}
+ #oc-concierge{bottom:calc(88px + env(safe-area-inset-bottom))!important}
+ #oc-concierge-panel{max-height:calc(70vh - env(safe-area-inset-bottom))!important}
+ #pwaInstall{bottom:calc(88px + env(safe-area-inset-bottom))!important}
+}
+</style>
+
 </head>
 <body>
 <div class="top">🚕 Ooty Cabz Taxi Service • Ooty Sightseeing • Coonoor • Pykara • Mudumalai • Airport & Railway Transfers</div>
