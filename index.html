@@ -7,8 +7,8 @@
 /* Remove any stray escaped newline text accidentally emitted before the page content. */
 document.addEventListener("DOMContentLoaded", function () {
   document.body.childNodes.forEach(function (node) {
-    if (node.nodeType === Node.TEXT_NODE && /^(?:\\n|\s)*$/.test(node.nodeValue · "")) {
-      if ((node.nodeValue · "").includes("\\n")) node.remove();
+    if (node.nodeType === Node.TEXT_NODE && /^(?:\\n|\s)*$/.test(node.nodeValue ?? "")) {
+      if ((node.nodeValue ?? "").includes("\\n")) node.remove();
     }
   });
 });
@@ -811,13 +811,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  document.querySelectorAll('a[href="#bookingPanel"]').forEach(function(link){link.addEventListener('click',function(e){e.preventDefault();openPanel();});});
  send.addEventListener('click',function(){
    const name=fields.name.value.trim(),phone=fields.phone.value.trim(),pickup=fields.pickup.value.trim(),destination=fields.destination.value.trim(),date=fields.date.value,time=fields.time.value,passengers=fields.passengers.value.trim(),vehicle=fields.vehicle.value,luggage=fields.luggage.value.trim();
-   if(!name · !phone · !pickup · !destination · !date · !time · !passengers · !vehicle){alert('Please complete your name, mobile number and all required trip details.');return;}
+   if(!name || !phone || !pickup || !destination || !date || !time || !passengers || !vehicle){alert('Please complete your name, mobile number and all required trip details.');return;}
    const phoneDigits=phone.replace(/\D/g,'');
-   if(phoneDigits.length<8 · phoneDigits.length>15){alert('Please enter a valid mobile / WhatsApp number with country code.');fields.phone.focus();return;}
+   if(phoneDigits.length<8 || phoneDigits.length>15){alert('Please enter a valid mobile / WhatsApp number with country code.');fields.phone.focus();return;}
    if(date<localToday){alert('Please choose today or a future travel date.');fields.date.focus();return;}
    const passengerCount=Number(passengers);
-   if(!Number.isInteger(passengerCount) · passengerCount<1){alert('Please enter a valid passenger count (at least 1).');fields.passengers.focus();return;}
-   const message='Hello Ooty Cabz, I want a taxi quote.\n\nName: '+name+'\nMobile / WhatsApp: '+phone+'\nPickup: '+pickup+'\nDestination / Tour: '+destination+'\nDate: '+date+'\nTime: '+time+'\nPassengers: '+passengers+'\nLuggage: '+(luggage · 'Not specified')+'\nVehicle: '+vehicle+'\n\nPlease share the fare and availability.';
+   if(!Number.isInteger(passengerCount) || passengerCount<1){alert('Please enter a valid passenger count (at least 1).');fields.passengers.focus();return;}
+   const message='Hello Ooty Cabz, I want a taxi quote.\n\nName: '+name+'\nMobile / WhatsApp: '+phone+'\nPickup: '+pickup+'\nDestination / Tour: '+destination+'\nDate: '+date+'\nTime: '+time+'\nPassengers: '+passengers+'\nLuggage: '+(luggage || 'Not specified')+'\nVehicle: '+vehicle+'\n\nPlease share the fare and availability.';
    window.open('https://wa.me/919650847369?text='+encodeURIComponent(message),'_blank','noopener');
  });
 })();
@@ -830,11 +830,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     const res=await fetch("/api/google-media",{headers:{accept:"application/json"}});
     const data=await res.json();
     if(!data.ok){grid.innerHTML='<div class="gallerynote"><strong>Google Business Profile media is being connected.</strong> The gallery is ready and will start showing your latest Google media after the secure Cloudflare settings are completed.</div>';return;}
-    const items=(data.items · []).filter(x=>x.imageUrl).slice(0,6);
+    const items=(data.items || []).filter(x=>x.imageUrl).slice(0,6);
     if(!items.length){grid.innerHTML='<div class="gallerynote"><strong>No Google media found yet.</strong> Add photos or videos to the Ooty Cabz Google Business Profile.</div>';return;}
     grid.innerHTML=items.map((item)=>{
       const isVideo=item.mediaFormat==="VIDEO";
-      const title=item.description · (isVideo ? "Ooty Cabz Video" : "Ooty Cabz Photo");
+      const title=item.description || (isVideo ? "Ooty Cabz Video" : "Ooty Cabz Photo");
       const date=item.createTime ? new Date(item.createTime).toLocaleDateString("en-IN") : "";
       const source=item.googleUrl ? '<a href="'+escapeHtml(item.googleUrl)+'" target="_blank" rel="noopener">View on Google</a>' : "";
       return '<div class="gallerycard"><div style="position:relative"><img src="'+escapeHtml(item.imageUrl)+'" alt="'+escapeHtml(title)+'" loading="lazy">'+(isVideo?'<span style="position:absolute;left:12px;bottom:12px;background:#0D281E;color:#fff;padding:7px 11px;border-radius:999px;font-weight:800;font-size:12px">▶ Video on Google</span>':'')+'</div><div class="gallerybody"><h3>'+escapeHtml(title)+'</h3><p class="credit">'+escapeHtml(date)+' '+source+'</p></div></div>';
@@ -843,7 +843,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     grid.innerHTML='<div class="gallerynote"><strong>Media is temporarily unavailable.</strong> Please refresh later.</div>';
   }
 })();
-function escapeHtml(value){return String(value · "").replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));}
+function escapeHtml(value){return String(value ?? "").replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));}
 </script>
 <link rel="stylesheet" href="/concierge.css">
 <script src="/concierge.js" defer></script>
