@@ -250,6 +250,7 @@ body{background:#FFFDF4;color:#20352B}
  .card:hover,.fleet:hover,.place:hover,.gallerycard:hover,.trustcard:hover{transform:none}
 }
 
+
 </style>
 <script type="application/ld+json">
 {
@@ -737,6 +738,38 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .bookbox .btn.wa-gold{background:#f28a22!important;color:#fff!important;border:2px solid #fff!important}
 @media(max-width:600px){.hero h1,.hero h1.title{font-size:clamp(38px,10vw,44px)!important;line-height:1.08!important}.gallerynote{font-size:15px!important;line-height:1.65!important}}
 </style>
+<style id="ootycabz-premium-black-gold-final">
+/* Final premium theme overrides: intentionally placed after all legacy/readability styles */
+:root{color-scheme:dark;--bg-main:#090b0a!important;--bg-card:#151917!important;--bg-dark:#050706!important;--green:#d6ad4f!important;--green-dark:#f2d58a!important;--text-primary:#f5f3ed!important;--text-secondary:#c4c7c1!important;--gold:#e2bd63!important;--gold-soft:#b98a32!important;--yellow:#f3d37a!important;--border:rgba(226,189,99,.22)!important;--shadow:0 14px 38px rgba(0,0,0,.32)!important;--footer-link:#f0dfb5!important}
+body{background:#090b0a!important;color:#f5f3ed!important}
+.top{background:#050706!important;color:#fff!important;border-bottom:2px solid #c99d43!important}
+.nav{background:rgba(8,11,9,.97)!important;border-bottom:1px solid #b98a3266!important}
+.brand,.links a:not(.cta){color:#f2d58a!important}
+.links a:not(.cta):hover,.link,.label{color:#e2bd63!important}
+.cta,.gold,.wa-gold,.btn-primary,.btn.gold{background:linear-gradient(135deg,#e4c36c,#b88b35)!important;color:#17130a!important;border-color:#d6ad4f!important}
+.hero{background-image:linear-gradient(90deg,rgba(5,7,6,.94),rgba(9,11,10,.76),rgba(9,11,10,.27)),url('/doddabetta-peak.jpg')!important;background-color:#090b0a!important}
+.hero h1,.hero p,.hero .eyebrow,.hero .hero-fare-note{color:#fff!important}
+.eyebrow{background:rgba(8,11,9,.82)!important;border-color:#e2bd63!important}
+.quick{background:#111613!important;color:#f5f3ed!important;border:1px solid #b98a3266!important;border-top:4px solid #e2bd63!important}
+.quick-title,.title,.section .title,.card h3,.fleet h3,.place h3,.review h3,.trustcard strong,.gallerybody h3{color:#f2d58a!important}
+.quickitem,.trustcard,.card,.fleet,.route,.place,.review,.gallerycard{background:#151917!important;color:#f5f3ed!important;border-color:#b98a3244!important;box-shadow:0 12px 30px #0005!important}
+.quickitem small,.card p,.fleet p,.place p,.review p,.sub,.gallerybody p,.gallerynote{color:#c4c7c1!important}
+.quickitem strong,.fleet li,.trustcard,.route,.pill{color:#f5f1e7!important}
+.soft,.section.soft{background:#101512!important;border-color:#b98a3233!important}
+.pill{background:#292313!important;border-color:#765d2c!important}
+.bookbox{background:linear-gradient(135deg,#17130b,#29200e)!important;border:2px solid #d6ad4f!important;color:#fff!important}
+.bookbox h2,.bookbox p{color:#fff!important}
+.bookbox .btn.wa-gold{background:linear-gradient(135deg,#e4c36c,#b88b35)!important;color:#17130a!important;border:1px solid #d6ad4f!important}
+.footer{background:#050706!important;border-top:2px solid #c99d43!important;color:#e8e0ce!important}
+.footer a{color:#f0dfb5!important}
+.float{background:#25d366!important;color:#073d18!important;border:2px solid #fff!important}
+.bottomnav{background:#080b09!important;border-top:1px solid #b98a3266!important}
+.bottomnav a,.bottomnav a:nth-child(2),.bottomnav a:nth-child(4){background:#080b09!important;color:#f2d58a!important}
+.bottomnav a:nth-child(3){background:#080b09!important;color:#25d366!important}
+.field input,.field select{background:#101512!important;color:#fff!important;border-color:#76613a!important}
+.field label{color:#e8d8a9!important}
+@media(max-width:700px){.hero{min-height:590px!important}.hero p{font-size:16px!important}.section{padding:52px 0!important}}
+</style>
 </head>
 <body>
 <div class="top">🚕 Ooty Cabz Taxi Service • Ooty Sightseeing • Coonoor • Pykara • Mudumalai • Airport & Railway Transfers</div>
@@ -797,31 +830,91 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <nav class="bottomnav" aria-label="Mobile booking navigation"><a href="#bookingPanel" id="mobileBook"><span>🚕</span>Quick Book</a><a href="tel:+919650847369" aria-label="Call Ooty Cabz" style="background:#0b3528;color:#fff;"><span>📞</span>Call Now</a><a href="https://wa.me/919650847369?text=Hello%20Ooty%20Cabz%2C%20I%20need%20a%20taxi%20booking." target="_blank" rel="noopener"><span>💬</span>WhatsApp</a><a href="/ooty-tour-packages/"><span>🗺️</span>Packages</a></nav>
 <script>
 (function(){
- const panel=document.getElementById('bookingPanel');
- const toggle=document.getElementById('toggleBooking');
- const send=document.getElementById('sendQuote');
- const fields={name:document.getElementById('customerName'),phone:document.getElementById('customerPhone'),pickup:document.getElementById('pickup'),destination:document.getElementById('destination'),date:document.getElementById('date'),time:document.getElementById('time'),passengers:document.getElementById('passengers'),vehicle:document.getElementById('vehicle'),luggage:document.getElementById('luggage')};
- // Prevent selecting a past travel date in the quick booking form.
- const today=new Date();
- const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
- fields.date.min=localToday;
- function openPanel(){panel.classList.add('show');toggle.textContent='Booking Details';panel.scrollIntoView({behavior:'smooth',block:'nearest'});}
- toggle.addEventListener('click',openPanel);
- document.getElementById('mobileBook').addEventListener('click',function(e){e.preventDefault();openPanel();});
- document.querySelectorAll('a[href="#bookingPanel"]').forEach(function(link){link.addEventListener('click',function(e){e.preventDefault();openPanel();});});
- send.addEventListener('click',function(){
-   const name=fields.name.value.trim(),phone=fields.phone.value.trim(),pickup=fields.pickup.value.trim(),destination=fields.destination.value.trim(),date=fields.date.value,time=fields.time.value,passengers=fields.passengers.value.trim(),vehicle=fields.vehicle.value,luggage=fields.luggage.value.trim();
-   if(!name · !phone · !pickup · !destination · !date · !time · !passengers · !vehicle){alert('Please complete your name, mobile number and all required trip details.');return;}
-   const phoneDigits=phone.replace(/\D/g,'');
-   if(phoneDigits.length<8 · phoneDigits.length>15){alert('Please enter a valid mobile / WhatsApp number with country code.');fields.phone.focus();return;}
-   if(date<localToday){alert('Please choose today or a future travel date.');fields.date.focus();return;}
-   const passengerCount=Number(passengers);
-   if(!Number.isInteger(passengerCount) · passengerCount<1){alert('Please enter a valid passenger count (at least 1).');fields.passengers.focus();return;}
-   const message='Hello Ooty Cabz, I want a taxi quote.\n\nName: '+name+'\nMobile / WhatsApp: '+phone+'\nPickup: '+pickup+'\nDestination / Tour: '+destination+'\nDate: '+date+'\nTime: '+time+'\nPassengers: '+passengers+'\nLuggage: '+(luggage · 'Not specified')+'\nVehicle: '+vehicle+'\n\nPlease share the fare and availability.';
-   window.open('https://wa.me/919650847369?text='+encodeURIComponent(message),'_blank','noopener');
- });
-})();
-</script>
+  'use strict';
+  const panel = document.getElementById('bookingPanel');
+  const toggle = document.getElementById('toggleBooking');
+  const mobileBook = document.getElementById('mobileBook');
+  const send = document.getElementById('sendQuote');
+  if (!panel || !toggle || !mobileBook || !send) return;
+
+  const fields = {
+    name: document.getElementById('customerName'),
+    phone: document.getElementById('customerPhone'),
+    pickup: document.getElementById('pickup'),
+    destination: document.getElementById('destination'),
+    date: document.getElementById('date'),
+    time: document.getElementById('time'),
+    passengers: document.getElementById('passengers'),
+    vehicle: document.getElementById('vehicle'),
+    luggage: document.getElementById('luggage')
+  };
+
+  const now = new Date();
+  const localToday = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  if (fields.date) fields.date.min = localToday;
+
+  function openBookingPanel(event) {
+    if (event) event.preventDefault();
+    panel.classList.add('show');
+    panel.style.display = 'grid';
+    toggle.textContent = 'Booking Details';
+    window.setTimeout(function () {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 80);
+  }
+
+  toggle.addEventListener('click', openBookingPanel);
+  mobileBook.addEventListener('click', openBookingPanel);
+  document.querySelectorAll('a[href="#bookingPanel"]').forEach(function (link) {
+    link.addEventListener('click', openBookingPanel);
+  });
+
+  send.addEventListener('click', function () {
+    const values = {};
+    Object.keys(fields).forEach(function (key) {
+      values[key] = fields[key] ? fields[key].value.trim() : '';
+    });
+
+    const required = ['name', 'phone', 'pickup', 'destination', 'date', 'time', 'passengers', 'vehicle'];
+    for (const key of required) {
+      if (!values[key]) {
+        alert('Please complete your name, mobile number and all required trip details.');
+        if (fields[key]) fields[key].focus();
+        return;
+      }
+    }
+
+    const phoneDigits = values.phone.replace(/\D/g, '');
+    if (phoneDigits.length < 8 || phoneDigits.length > 15) {
+      alert('Please enter a valid mobile / WhatsApp number with country code.');
+      fields.phone.focus();
+      return;
+    }
+    if (values.date < localToday) {
+      alert('Please choose today or a future travel date.');
+      fields.date.focus();
+      return;
+    }
+    const passengerCount = Number(values.passengers);
+    if (!Number.isInteger(passengerCount) || passengerCount < 1 || passengerCount > 50) {
+      alert('Please enter a valid passenger count between 1 and 50.');
+      fields.passengers.focus();
+      return;
+    }
+
+    const message = 'Hello Ooty Cabz, I want a taxi quote.\n\n' +
+      'Name: ' + values.name + '\n' +
+      'Mobile / WhatsApp: ' + values.phone + '\n' +
+      'Pickup: ' + values.pickup + '\n' +
+      'Destination / Tour: ' + values.destination + '\n' +
+      'Date: ' + values.date + '\n' +
+      'Time: ' + values.time + '\n' +
+      'Passengers: ' + values.passengers + '\n' +
+      'Luggage: ' + (values.luggage || 'Not specified') + '\n' +
+      'Vehicle: ' + values.vehicle + '\n\nPlease share the fare and availability.';
+    window.open('https://wa.me/919650847369?text=' + encodeURIComponent(message), '_blank', 'noopener');
+  });
+})();</script>
 <script>
 (async function(){
   const grid=document.getElementById("gbpMediaGrid");
