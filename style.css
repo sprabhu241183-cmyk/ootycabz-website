@@ -1,43 +1,14 @@
-/* Ooty Cabz — Nature Fresh theme for all service and route pages */
-:root{
- color-scheme:light;
- --oc-ink:#20352B;--oc-green:#174B36;--oc-leaf:#4E8D55;
- --oc-lime:#A8D957;--oc-gold:#E5A34B;--oc-paper:#FFFDF4;
- --oc-line:#E3EADF;--oc-muted:#58675E;
- --oc-shadow:0 14px 38px rgba(23,75,54,.09)
-}
-body.subpage{background:var(--oc-paper)!important;color:var(--oc-ink)!important}
-body.subpage header{background:linear-gradient(135deg,#123B2D,#246B49)!important;border-bottom:3px solid var(--oc-lime)!important}
-body.subpage header p{color:#F0F7EF!important}
-body.subpage main>section,body.subpage main>.card,body.subpage main>article{
- background:#fff!important;border-color:var(--oc-line)!important;
- box-shadow:var(--oc-shadow)!important;border-radius:18px
-}
-body.subpage h1,body.subpage h2,body.subpage h3{color:var(--oc-green)!important}
-body.subpage p,body.subpage li{color:var(--oc-muted)!important}
-body.subpage a{color:#236344!important}
-body.subpage a:hover{color:#174B36!important}
-body.subpage a.button,body.subpage button,body.subpage .btn{
- background:linear-gradient(135deg,#A8D957,#7EBB3D)!important;color:#173B26!important;
- border-radius:11px;min-height:46px
-}
-body.subpage input,body.subpage select,body.subpage textarea{
- background:#fff!important;border-color:#D9E4D8!important;color:var(--oc-ink)!important
-}
-body.subpage input:focus,body.subpage select:focus,body.subpage textarea:focus{
- outline:3px solid #A8D95755!important;border-color:#4E8D55!important
-}
-body.subpage footer{background:#123B2D!important;border-top:3px solid #A8D957!important;color:#E8F2E9!important}
-body.subpage footer a{color:#D8EDB8!important}
-body.subpage th{background:#EFF6E9!important;color:var(--oc-green)!important}
-:focus-visible{outline:3px solid #A8D957!important;outline-offset:3px!important}
-body.subpage{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.7;letter-spacing:-.01em}
-body.subpage main{max-width:1180px;margin-inline:auto;padding-inline:18px}
-body.subpage h1,body.subpage h2,body.subpage h3{letter-spacing:-.035em;line-height:1.2}
-body.subpage p,body.subpage li{line-height:1.75}
-body.subpage a.button,body.subpage button,body.subpage .btn{transition:transform .2s ease,box-shadow .2s ease}
-body.subpage a.button:hover,body.subpage button:hover,body.subpage .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(23,75,54,.14)}
-body.subpage input,body.subpage select,body.subpage textarea{min-height:46px;border-radius:10px}
-body.subpage img{max-width:100%;height:auto}
-@media(max-width:700px){body.subpage main{padding-inline:14px}body.subpage main>section,body.subpage main>.card,body.subpage main>article{border-radius:14px}}
+/* Ooty Cabz — premium black and gold theme for service pages */
+:root{color-scheme:dark;--oc-ink:#f4f1e8;--oc-green:#e8c85d;--oc-leaf:#d4af37;--oc-lime:#e8c85d;--oc-gold:#d4af37;--oc-paper:#0b0b0b;--oc-line:rgba(212,175,55,.25);--oc-muted:#c8c5bb;--oc-shadow:0 16px 38px rgba(0,0,0,.32)}
+body.subpage{background:#0b0b0b!important;color:#f4f1e8!important}
+body.subpage header,body.subpage footer{background:#080808!important;border-color:#d4af37!important}
+body.subpage header p,body.subpage footer,body.subpage footer a{color:#f4f1e8!important}
+body.subpage main>section,body.subpage main>.card,body.subpage main>article{background:#151515!important;color:#f4f1e8!important;border:1px solid var(--oc-line)!important;box-shadow:var(--oc-shadow)!important}
+body.subpage h1,body.subpage h2,body.subpage h3{color:#e8c85d!important}
+body.subpage p,body.subpage li{color:#c8c5bb!important}
+body.subpage a{color:#e8c85d!important}
+body.subpage a.button,body.subpage button,body.subpage .btn{background:linear-gradient(135deg,#e8c85d,#b88724)!important;color:#17130a!important}
+body.subpage input,body.subpage select,body.subpage textarea{background:#171717!important;border-color:#8c7437!important;color:#fff!important}
+body.subpage footer{border-top:3px solid #d4af37!important}
+:focus-visible{outline:3px solid #e8c85d!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){body.subpage *,body.subpage *::before,body.subpage *::after{transition:none!important;animation:none!important}}
