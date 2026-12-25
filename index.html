@@ -251,26 +251,6 @@ body{background:#FFFDF4;color:#20352B}
 }
 
 
-/* Premium black-and-gold redesign */
-:root{--bg-main:#090b0a;--bg-card:#151917;--bg-dark:#050706;--green:#d6ad4f;--green-dark:#f2d58a;--text-primary:#f5f3ed;--text-secondary:#c4c7c1;--gold:#e2bd63;--gold-soft:#b98a32;--yellow:#f3d37a;--border:rgba(226,189,99,.22);--shadow:0 14px 38px rgba(0,0,0,.32);--footer-link:#f0dfb5}
-body{background:#090b0a;color:#f5f3ed}
-.nav{background:#080b09f5;border-bottom:1px solid #b98a3255}
-.brand,.links a{color:#f2d58a}
-.hero{background:linear-gradient(90deg,#050706f2,#090b0ac4),url('/doddabetta-peak.jpg') center/cover}
-.quick{background:#111613;color:#f5f3ed;border:1px solid #b98a3266}
-.quick-title,.title,.card h3,.fleet h3,.place h3,.review h3,.trustcard strong{color:#f2d58a}
-.quickitem,.trustcard,.card,.fleet,.route,.place,.review{background:#151917;color:#f5f3ed;border-color:#b98a3244;box-shadow:0 12px 30px #0005}
-.quickitem small,.card p,.fleet p,.place p,.review p,.sub{color:#c4c7c1}
-.soft{background:#101512;border-color:#b98a3233}
-.label{color:#e2bd63}
-.route{color:#f2d58a}
-.bookbox{background:linear-gradient(135deg,#17130b,#29200e);border-color:#d6ad4f}
-.bookbox p{color:#eee5d1}
-.footer{background:#050706;border-top:2px solid #c99d43}
-.float{background:#25d366;color:#073d18}
-.bottomnav{background:#080b09;border-top:1px solid #b98a3266}
-@media(max-width:700px){.navin{padding:11px 14px}.links{gap:10px}.links a{font-size:12px}.hero{min-height:590px}.hero p{font-size:16px}.section{padding:52px 0}}
-
 </style>
 <script type="application/ld+json">
 {
@@ -757,6 +737,38 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .bookbox,.bookbox h2,.bookbox p{color:#fff!important}
 .bookbox .btn.wa-gold{background:#f28a22!important;color:#fff!important;border:2px solid #fff!important}
 @media(max-width:600px){.hero h1,.hero h1.title{font-size:clamp(38px,10vw,44px)!important;line-height:1.08!important}.gallerynote{font-size:15px!important;line-height:1.65!important}}
+</style>
+<style id="ootycabz-premium-black-gold-final">
+/* Final premium theme overrides: intentionally placed after all legacy/readability styles */
+:root{color-scheme:dark;--bg-main:#090b0a!important;--bg-card:#151917!important;--bg-dark:#050706!important;--green:#d6ad4f!important;--green-dark:#f2d58a!important;--text-primary:#f5f3ed!important;--text-secondary:#c4c7c1!important;--gold:#e2bd63!important;--gold-soft:#b98a32!important;--yellow:#f3d37a!important;--border:rgba(226,189,99,.22)!important;--shadow:0 14px 38px rgba(0,0,0,.32)!important;--footer-link:#f0dfb5!important}
+body{background:#090b0a!important;color:#f5f3ed!important}
+.top{background:#050706!important;color:#fff!important;border-bottom:2px solid #c99d43!important}
+.nav{background:rgba(8,11,9,.97)!important;border-bottom:1px solid #b98a3266!important}
+.brand,.links a:not(.cta){color:#f2d58a!important}
+.links a:not(.cta):hover,.link,.label{color:#e2bd63!important}
+.cta,.gold,.wa-gold,.btn-primary,.btn.gold{background:linear-gradient(135deg,#e4c36c,#b88b35)!important;color:#17130a!important;border-color:#d6ad4f!important}
+.hero{background-image:linear-gradient(90deg,rgba(5,7,6,.94),rgba(9,11,10,.76),rgba(9,11,10,.27)),url('/doddabetta-peak.jpg')!important;background-color:#090b0a!important}
+.hero h1,.hero p,.hero .eyebrow,.hero .hero-fare-note{color:#fff!important}
+.eyebrow{background:rgba(8,11,9,.82)!important;border-color:#e2bd63!important}
+.quick{background:#111613!important;color:#f5f3ed!important;border:1px solid #b98a3266!important;border-top:4px solid #e2bd63!important}
+.quick-title,.title,.section .title,.card h3,.fleet h3,.place h3,.review h3,.trustcard strong,.gallerybody h3{color:#f2d58a!important}
+.quickitem,.trustcard,.card,.fleet,.route,.place,.review,.gallerycard{background:#151917!important;color:#f5f3ed!important;border-color:#b98a3244!important;box-shadow:0 12px 30px #0005!important}
+.quickitem small,.card p,.fleet p,.place p,.review p,.sub,.gallerybody p,.gallerynote{color:#c4c7c1!important}
+.quickitem strong,.fleet li,.trustcard,.route,.pill{color:#f5f1e7!important}
+.soft,.section.soft{background:#101512!important;border-color:#b98a3233!important}
+.pill{background:#292313!important;border-color:#765d2c!important}
+.bookbox{background:linear-gradient(135deg,#17130b,#29200e)!important;border:2px solid #d6ad4f!important;color:#fff!important}
+.bookbox h2,.bookbox p{color:#fff!important}
+.bookbox .btn.wa-gold{background:linear-gradient(135deg,#e4c36c,#b88b35)!important;color:#17130a!important;border:1px solid #d6ad4f!important}
+.footer{background:#050706!important;border-top:2px solid #c99d43!important;color:#e8e0ce!important}
+.footer a{color:#f0dfb5!important}
+.float{background:#25d366!important;color:#073d18!important;border:2px solid #fff!important}
+.bottomnav{background:#080b09!important;border-top:1px solid #b98a3266!important}
+.bottomnav a,.bottomnav a:nth-child(2),.bottomnav a:nth-child(4){background:#080b09!important;color:#f2d58a!important}
+.bottomnav a:nth-child(3){background:#080b09!important;color:#25d366!important}
+.field input,.field select{background:#101512!important;color:#fff!important;border-color:#76613a!important}
+.field label{color:#e8d8a9!important}
+@media(max-width:700px){.hero{min-height:590px!important}.hero p{font-size:16px!important}.section{padding:52px 0!important}}
 </style>
 </head>
 <body>
