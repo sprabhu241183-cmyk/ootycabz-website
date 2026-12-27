@@ -61,6 +61,14 @@ input::placeholder,textarea::placeholder{color:#59675f!important;opacity:1!impor
 .btn,.cta,button{opacity:1!important}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d97706!important;outline-offset:3px}
 @media(max-width:600px){body{font-size:16px}p,li,.sub,.meta,.note,.gallerynote{line-height:1.65}}
+
+/* ACCESSIBILITY FIX: keep text readable on dark hero, CTA and footer backgrounds. */
+header h1,header h2,header h3,.hero h1,.hero h2,.hero h3,.bookbox h1,.bookbox h2,.bookbox h3,.cta h1,.cta h2,.cta h3{color:#fff!important;opacity:1!important}
+header p,header li,.hero p,.hero li,.bookbox p,.bookbox li,.cta p,.cta li{color:#f8fafc!important;opacity:1!important}
+header .btn,header a.btn,.hero .btn,.bookbox .btn,.cta .btn{color:#10251b!important;opacity:1!important}
+footer,footer p,footer li,footer small,footer address,footer span,footer strong,footer a,.footer,.footer p,.footer li,.footer small,.footer address,.footer span,.footer strong,.footer a{color:#f4f8f5!important;opacity:1!important}
+footer h1,footer h2,footer h3,.footer h1,.footer h2,.footer h3{color:#fff!important;opacity:1!important}
+footer a,.footer a{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
