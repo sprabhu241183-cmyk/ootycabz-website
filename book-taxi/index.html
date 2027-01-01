@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Easy Taxi Booking in Ooty | Ooty Cabz</title>
+<meta name="description" content="Send your Ooty taxi booking enquiry in a few easy steps. Choose pickup, destination, travel date, passengers and vehicle. Ooty Cabz responds on WhatsApp.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ootycabz.com/book-taxi/">
+<meta name="theme-color" content="#0b3528">
+<style>
+:root{--green:#0b3528;--green2:#14523a;--cream:#f7f8f3;--gold:#d5ad4b;--ink:#17231e;--muted:#5b6b62;--line:#dfe7df;--white:#fff;--wa:#1fbd60}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif}a{color:inherit}.top{background:var(--green);color:#fff;text-align:center;padding:8px 12px;font-size:13px}.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.navin{max-width:980px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{text-decoration:none;font-weight:900;font-size:22px;color:var(--green)}.navlinks{display:flex;gap:10px;align-items:center}.navlinks a{font-weight:800;text-decoration:none;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:12px;padding:13px 17px;font-weight:850;cursor:pointer}.gold{background:var(--gold);color:#17231e}.green{background:var(--green);color:#fff}.wa{background:var(--wa);color:#07351c}.wrap{max-width:760px;margin:0 auto;padding:34px 16px 100px}.intro{text-align:center;margin:5px auto 22px}.eyebrow{display:inline-block;color:var(--green);font-weight:850;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.intro h1{font-size:clamp(30px,6vw,44px);line-height:1.1;letter-spacing:-.04em;color:var(--green);margin:10px 0}.intro p{color:var(--muted);margin:0 auto;max-width:570px}.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:20px;padding:clamp(18px,4vw,30px);box-shadow:0 14px 40px rgba(11,53,40,.08)}.card h2{margin:0 0 5px;color:var(--green);font-size:23px}.hint{color:var(--muted);font-size:14px;margin:0 0 20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:800;color:#34483d}input,select{width:100%;min-height:49px;padding:12px 13px;border:1px solid #cfdacf;border-radius:11px;background:#fff;color:var(--ink);font:inherit}input:focus,select:focus{outline:3px solid #d5ad4b55;border-color:#b18a2d}.actions{display:grid;gap:10px;margin-top:20px}.actions .btn{width:100%;font-size:16px}.note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 0}.alt{text-align:center;margin:19px 0 0;color:var(--muted);font-size:14px}.alt a{color:var(--green);font-weight:850}.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0}.trust span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:12px;font-weight:750;color:var(--green)}.foot{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}.sticky{display:none}
+@media(max-width:600px){.navin{padding:11px 14px}.brand{font-size:19px}.navlinks a:not(.btn){display:none}.wrap{padding:24px 12px 110px}.grid{grid-template-columns:1fr;gap:12px}.field.full{grid-column:auto}.card{padding:18px 15px;border-radius:16px}.intro h1{font-size:34px}.sticky{position:fixed;display:grid;grid-template-columns:1fr 1fr;gap:8px;bottom:0;left:0;right:0;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);z-index:8}.sticky .btn{padding:12px 8px;font-size:14px}}
+</style>
+</head>
+<body>
+<div class="top">Ooty Cabz Taxi Service · Trusted local travel support since 2014</div>
+<nav class="nav"><div class="navin"><a class="brand" href="/">🚕 Ooty Cabz</a><div class="navlinks"><a href="/">Home</a><a class="btn green" href="https://ooty-cabz-taxi-service.ai.studio/" target="_blank" rel="noopener">Online Booking App</a></div></div></nav>
+<main class="wrap">
+<div class="intro"><span class="eyebrow">Simple · Quick · Direct</span><h1>Book Your Ooty Taxi</h1><p>Share your travel details below. Your enquiry will open in WhatsApp so our team can check the vehicle and send you the exact quotation.</p></div>
+<div class="trust"><span>Local Ooty service</span><span>Clear quotations</span><span>Direct WhatsApp support</span></div>
+<section class="card" aria-labelledby="formTitle">
+<h2 id="formTitle">Your trip details</h2><p class="hint">Please fill in the required details. No payment is taken on this page.</p>
+<form id="bookingForm">
+<div class="grid">
+<div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" maxlength="80" placeholder="Enter your name" required></div>
+<div class="field"><label for="phone">Your mobile / WhatsApp *</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Include country code" required></div>
+<div class="field"><label for="pickup">Pickup location *</label><input id="pickup" name="pickup" maxlength="120" placeholder="Hotel, Ooty, airport..." required></div>
+<div class="field"><label for="destination">Drop location / tour *</label><input id="destination" name="destination" maxlength="120" placeholder="Coonoor, Pykara, Coimbatore..." required></div>
+<div class="field"><label for="date">Travel date *</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="time">Pickup time *</label><input id="time" name="time" type="time" required></div>
+<div class="field"><label for="passengers">Number of passengers *</label><input id="passengers" name="passengers" type="number" min="1" max="50" step="1" inputmode="numeric" placeholder="Example: 4" required></div>
+<div class="field"><label for="vehicle">Preferred vehicle *</label><select id="vehicle" name="vehicle" required><option value="">Choose a vehicle</option><option>Sedan (Etios / Dzire)</option><option>Ertiga</option><option>Innova</option><option>Innova Crysta</option><option>Tempo Traveller</option><option>Not sure – please suggest</option></select></div>
+<div class="field full"><label for="luggage">Luggage / additional details (optional)</label><input id="luggage" name="luggage" maxlength="180" placeholder="Example: 3 suitcases, child seat request, return trip"></div>
+</div>
+<div class="actions"><button class="btn wa" type="submit">💬 Send Booking Enquiry on WhatsApp</button></div>
+<p class="note">This is an enquiry only. Your booking is confirmed only after Ooty Cabz checks availability and confirms the fare.</p>
+</form>
+</section>
+<p class="alt">Prefer the dedicated booking app? <a href="https://ooty-cabz-taxi-service.ai.studio/" target="_blank" rel="noopener">Open Ooty Cabz Online Booking</a>.</p>
+<div class="foot">Ooty Cabz Taxi Service · Ooty, The Nilgiris · <a href="tel:+919650847369">+91 96508 47369</a></div>
+</main>
+<div class="sticky"><a class="btn green" href="tel:+919650847369">📞 Call Now</a><a class="btn wa" href="https://wa.me/919650847369">WhatsApp</a></div>
+<script>
+(function(){
+ const form=document.getElementById('bookingForm');
+ const date=document.getElementById('date');
+ const now=new Date(); const localToday=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10); date.min=localToday;
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!form.reportValidity()) return;
+  const value=id=>document.getElementById(id).value.trim();
+  const lines=[
+   'Hello Ooty Cabz, I would like to enquire about a taxi booking.',
+   '',
+   'Name: '+value('name'),
+   'Mobile: '+value('phone'),
+   'Pickup: '+value('pickup'),
+   'Destination / Tour: '+value('destination'),
+   'Travel Date: '+value('date'),
+   'Pickup Time: '+value('time'),
+   'Passengers: '+value('passengers'),
+   'Preferred Vehicle: '+value('vehicle'),
+   'Luggage / Notes: '+(value('luggage')||'Not specified'),
+   '',
+   'Please check availability and share the exact quotation.'
+  ];
+  window.location.href='https://wa.me/919650847369?text='+encodeURIComponent(lines.join('\n'));
+ });
+})();
+</script>
+</body>
+</html>
